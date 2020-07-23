@@ -1,4 +1,3 @@
-# Club
 <h1>Programming Club Card and Introduction</h1>
     <p><strong>Instructions:</strong> read everything then print out and sign before giving the form to the person teaching at the club.</p><br>
     Name: ______________________________<br><br>
