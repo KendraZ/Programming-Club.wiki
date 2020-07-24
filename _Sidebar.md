@@ -1,1 +1,2 @@
-Computer Programming is awesome.  Computer Programming is what makes games, iPad, Apps and more.  I will teach you the basics.  Here is some languages to learn, Html and JavaScript.  Html is what I'll teach you first.  Then I'll teach you JavaScript basics. You'll love JS and Html! Join the club to learn more!  
+# Computer
+ Computer Programming is awesome.  Computer Programming is what makes games, iPad, Apps and more.  I will teach you the basics.  Here is some languages to learn, Html and JavaScript.  Html is what I'll teach you first.  Then I'll teach you JavaScript basics. You'll love JS and Html! Join the club to learn more!  
